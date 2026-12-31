@@ -1,0 +1,6 @@
+aiohttp
+discord.py
+discord.py-pagination
+python-dotenv
+gspread
+supabase
